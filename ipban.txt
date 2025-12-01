@@ -9377,3 +9377,4 @@
 97.107.128.0/20
 98.126.0.0/16
 98.142.245.0/24
+﻿! Title: Dandelion Sprout's Disallowed Clients for AdGuard Home in Particular
